@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="FreeDNS">
+  <rect width="256" height="256" rx="48" fill="#0f172a"/>
+  <path d="M128 34a94 94 0 1 0 0 188 94 94 0 0 0 0-188Zm0 18c11 0 24 16 31 42h-62c7-26 20-42 31-42Zm-54 60h50v32H62a75 75 0 0 1 12-32Zm-12 50h62v41c-19-3-35-18-48-41H62Zm80 41v-41h38c-13 23-29 38-48 41Zm47-59h-47v-32h40a75 75 0 0 1 7 32Zm-7-50h-45c-4-16-10-30-17-40 26 3 49 18 62 40Zm-46 18v32h-16v-32h16Zm-15-58c-7 10-13 24-17 40H74c13-22 36-37 62-40Z" fill="#38bdf8"/>
+  <path d="M74 162h108" stroke="#f8fafc" stroke-width="14" stroke-linecap="round"/>
+  <path d="M88 162h80" stroke="#22c55e" stroke-width="6" stroke-linecap="round"/>
+</svg>

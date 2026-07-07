@@ -1,0 +1,12 @@
+{
+  "domain": "freedns",
+  "name": "FreeDNS",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://www.home-assistant.io/integrations/freedns",
+  "issue_tracker": "https://github.com/Wheemer/ha-freedns/issues",
+  "iot_class": "cloud_push",
+  "quality_scale": "legacy",
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

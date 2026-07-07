@@ -1,0 +1,70 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Choose how Home Assistant should update your FreeDNS record.",
+        "data": {
+          "credential_type": "Update credential"
+        }
+      },
+      "credentials": {
+        "description": "Enter your FreeDNS update credential.",
+        "data": {
+          "access_token": "Access token",
+          "url": "Update URL"
+        }
+      },
+      "reconfigure_credentials": {
+        "description": "Update your FreeDNS credential.",
+        "data": {
+          "access_token": "Access token",
+          "url": "Update URL"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "[%key:common::config_flow::error::cannot_connect%]",
+      "invalid_update_url": "The FreeDNS update URL or access token is invalid.",
+      "timeout": "Timed out connecting to FreeDNS.",
+      "unknown": "[%key:common::config_flow::error::unknown%]",
+      "update_failed": "FreeDNS rejected the update request."
+    },
+    "abort": {
+      "already_configured": "[%key:common::config_flow::abort::already_configured_service%]"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Update interval"
+        }
+      }
+    }
+  },
+  "selector": {
+    "credential_type": {
+      "options": {
+        "access_token": "Access token",
+        "url": "Full update URL"
+      }
+    }
+  },
+  "exceptions": {
+    "connection_error": {
+      "message": "Cannot connect to FreeDNS."
+    },
+    "invalid_update_url": {
+      "message": "The FreeDNS update URL or access token is invalid."
+    },
+    "update_failed": {
+      "message": "FreeDNS rejected the update request."
+    }
+  },
+  "issues": {
+    "deprecated_yaml_import_issue_error": {
+      "description": "Configuring FreeDNS using YAML is being removed but there was an error when trying to import the YAML configuration.\n\nEnsure the YAML configuration is correct and restart Home Assistant to try again or remove the FreeDNS YAML configuration from your `configuration.yaml` file and continue to [set up the integration]({url}) manually.",
+      "title": "The FreeDNS YAML configuration import failed"
+    }
+  }
+}
